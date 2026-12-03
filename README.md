@@ -72,4 +72,4 @@
     </td>
   </tr>
 </table>
-**[Open Chapel of Code (HTML Version)]
+[https://cutjp4.github.io/JienJava/](https://cutjp4.github.io/JienJava/)
