@@ -1,7 +1,7 @@
 <table width="100%">
   <tr>
     <td align="center">
-      <img src="goth.jpg" width="100%" alt="Southern Gothic top banner" />
+      <img src="Pic1.webp" width="100%" alt="Southern Gothic top banner" />
       <h1>ℭ𝔥𝔞𝔭𝔢𝔩 𝔬𝔣 ℭ𝔬𝔡𝔢</h1>
       <p>ꜱᴛɪʟʟ ʟᴇᴀʀɴɪɴɢ, ᴄʀᴇᴀᴛɪɴɢ, ᴀɴᴅ ꜰɪɴᴅɪɴɢ ᴍʏ ᴏᴡɴ ᴡᴀʏ.</p>
     </td>
