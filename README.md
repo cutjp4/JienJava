@@ -2,7 +2,7 @@
   <tr>
     <td align="center">
       <img src="goth.jpg" width="100%" alt="Southern Gothic top banner" />
-      <h1>welcome to my little corner of the internet</h1>
+      <h1>Welcome to My Little Corner of the Internet</h1>
       <p><i>still learning, creating, and finding my own way. 🕯️</i></p>
     </td>
   </tr>
@@ -27,7 +27,7 @@
       </p>
     </td>
     <td width="40%" valign="top">
-      <h3>beyond the code 🌲</h3>
+      <h3>Beyond the Code 🌲</h3>
       <p>A few things I enjoy outside of programming:</p>
       <ul>
         <li><b>Music:</b> Southern Gothic, alternative music, and artists like Ethel Cain.</li>
