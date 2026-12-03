@@ -1,1 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ℭ𝔥𝔞𝔭𝔢𝔩 𝔬𝔣 ℭ𝔬𝔡𝔢</title>
+  <style>
+    :root {
+      --bg-chapel: #0E110F;
+      --rust-earth: #4A2C23;
+      --moss-muted: #8E8875;
+      --bone-light: #E6E1D6;
+      --card-dark: #181C19;
+      --card-moss: #262922;
+    }
 
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-chapel);
+      color: var(--bone-light);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+      padding: 24px 16px 60px;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .hero-box {
+      background-color: var(--card-dark);
+      border-radius: 22px;
+      overflow: hidden;
+      text-align: center;
+      padding-bottom: 28px;
+      margin-bottom: 24px;
+    }
+
+    .hero-box img {
+      width: 100%;
+      display: block;
+      max-height: 360px;
+      object-fit: cover;
+    }
+
+    .hero-box h1 {
+      font-size: 2.3rem;
+      margin-top: 20px;
+      letter-spacing: 1px;
+      color: var(--bone-light);
+    }
+
+    .hero-box .tagline {
+      margin-top: 6px;
+      color: var(--moss-muted);
+      font-size: 1rem;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+
+    .panel-intro {
+      background-color: var(--card-dark);
+      border-radius: 20px;
+      padding: 24px;
+    }
+
+    .panel-beyond {
+      background-color: var(--card-moss);
+      border-radius: 20px;
+      padding: 24px;
+    }
+
+    h3.section-title {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+      color: var(--bone-light);
+    }
+
+    p {
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+
+    ul {
+      padding-left: 18px;
+      margin-top: 8px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      font-size: 0.94rem;
+    }
+
+    .badges {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .lab-heading {
+      text-align: center;
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+      color: var(--bone-light);
+    }
+
+    .lab-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .lab-card {
+      border-radius: 20px;
+      padding: 22px 18px;
+      text-align: center;
+      color: var(--bone-light);
+    }
+
+    .lab-card.one {
+      background-color: var(--rust-earth);
+    }
+
+    .lab-card.two {
+      background-color: #2A2D26;
+    }
+
+    .lab-card.three {
+      background-color: #3A3429;
+    }
+
+    .lab-card h4 {
+      font-size: 0.92rem;
+      margin-bottom: 8px;
+      letter-spacing: 0.5px;
+    }
+
+    .lab-card p {
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+      color: var(--bone-light);
+    }
+
+    @media (max-width: 768px) {
+      .two-col,
+      .lab-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero-box">
+      <img src="Pic1.webp" alt="Southern Gothic top banner" />
+      <h1>ℭ𝔥𝔞𝔭𝔢𝔩 𝔬𝔣 ℭ𝔬𝔡𝔢</h1>
+      <p class="tagline">ꜱᴛɪʟʟ ʟᴇᴀʀɴɪɴɢ, ᴄʀᴇᴀᴛɪɴɢ, ᴀɴᴅ ꜰɪɴᴅɪɴɢ ᴍʏ ᴏᴡɴ ᴡᴀʏ.</p>
+    </section>
+
+    <section class="two-col">
+      <div class="panel-intro">
+        <h3 class="section-title">𝐈. 𝐇𝐞𝐥𝐥𝐨, 𝐈'𝐦 𝐉𝐚𝐩𝐲!</h3>
+        <p>I'm an IT student who enjoys exploring technology and finding different ways to express my creativity.</p>
+        <p>My interest in coding started back in junior high school when I was first introduced to HTML. I remember being fascinated by how a few lines of code could turn into something I actually created myself. That experience really sparked my interest in programming and made me want to learn more about it. After deciding to shift courses, I'm now continuing my journey in Information Technology, learning new things and figuring out which areas I enjoy the most.</p>
+        <p>Outside of academics and coding, I have quite a few interests. I enjoy doing makeup, experimenting with different styles, and expressing myself through the clothes I wear. I also like sewing and stitching, especially whenever I have free time to customize or make something of my own.</p>
+        <p>When it comes to entertainment, I'm really into music, particularly Southern Gothic and alternative sounds. Ethel Cain is one of the artists I enjoy listening to. I also love horror movies, especially psychological horror and slasher films, along with anime and video games. Gaming has always been something I enjoy because it's a nice way to unwind and escape from the usual routine.</p>
+        <p>This GitHub profile is where I'll be sharing some of my school activities, coding exercises, projects, and the things I learn along the way.</p>
+        <div class="badges">
+          <img src="https://img.shields.io/badge/Java-4A2C23?style=for-the-badge&logo=openjdk&logoColor=E6E1D6" alt="Java" />
+          <img src="https://img.shields.io/badge/C-0E110F?style=for-the-badge&logo=c&logoColor=E6E1D6" alt="C" />
+          <img src="https://img.shields.io/badge/Python-8E8875?style=for-the-badge&logo=python&logoColor=0E110F" alt="Python" />
+          <img src="https://img.shields.io/badge/HTML-4A2C23?style=for-the-badge&logo=html5&logoColor=E6E1D6" alt="HTML" />
+        </div>
+      </div>
+
+      <aside class="panel-beyond">
+        <h3 class="section-title">𝐈𝐈. 𝐁𝐞𝐲𝐨𝐧𝐝 𝐭𝐡𝐞 𝐂𝐨𝐝𝐞</h3>
+        <p>ᴀ ꜰᴇᴡ ᴛʜɪɴɢꜱ ɪ ᴇɴᴊᴏʏ ᴏᴜᴛꜱɪᴅᴇ ᴏꜰ ᴘʀᴏɢʀᴀᴍᴍɪɴɢ:</p>
+        <ul>
+          <li><b>Music:</b> Southern Gothic, alternative music, and artists like Ethel Cain.</li>
+          <li><b>Fashion &amp; Styling:</b> Putting outfits together, experimenting with different aesthetics, and finding ways to express myself through clothing.</li>
+          <li><b>Makeup:</b> Trying different looks and experimenting with cosmetics.</li>
+          <li><b>Sewing:</b> Stitching, altering, and making little clothing projects during my free time.</li>
+          <li><b>Gaming:</b> Playing video games whenever I want to relax or take a break.</li>
+          <li><b>Movies:</b> Horror films, especially psychological horror and slasher movies.</li>
+          <li><b>Anime:</b> Watching different series and discovering interesting stories and characters.</li>
+          <li><b>Technology:</b> Coding, web development, and learning more about the IT field.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <h3 class="lab-heading">𝐈𝐈𝐈. 𝐌𝐲 𝐏𝐫𝐨𝐣𝐞𝐜𝐭𝐬 &amp; 𝐋𝐚𝐛 𝐋𝐢𝐧𝐤𝐬</h3>
+    <section class="lab-grid">
+      <div class="lab-card one">
+        <h4>ᴄʜᴀᴘᴛᴇʀ 1 · ᴍɪᴅᴛᴇʀᴍ ʟᴀʙ ᴛᴀꜱᴋ ₁</h4>
+        <p>MidtermLabTask1.java</p>
+        <a href="https://github.com/cutjp4/JienJava/blob/main/Midterm/Lab%20Task%201/MidtermLabTask1.java">
+          <img src="https://img.shields.io/badge/View_Code-0E110F?style=for-the-badge&logo=github&logoColor=E6E1D6" alt="View Code" />
+        </a>
+      </div>
+
+      <div class="lab-card two">
+        <h4>ᴄʜᴀᴘᴛᴇʀ 1 · ᴍɪᴅᴛᴇʀᴍ ʟᴀʙ ᴛᴀꜱᴋ ₂</h4>
+        <p>MidtermLabTask2.java</p>
+        <a href="https://github.com/cutjp4/JienJava/blob/main/Midterm/Lab%20Task%202/MidtermLabTask2.java">
+          <img src="https://img.shields.io/badge/View_Code-4A2C23?style=for-the-badge&logo=github&logoColor=E6E1D6" alt="View Code" />
+        </a>
+      </div>
+
+      <div class="lab-card three">
+        <h4>ᴄʜᴀᴘᴛᴇʀ 1 · ᴍɪᴅᴛᴇʀᴍ ʟᴀʙ ᴛᴀꜱᴋ ₃</h4>
+        <p>StudentGradesMan.java</p>
+        <a href="https://github.com/cutjp4/JienJava/blob/main/Midterm/Lab%20Task%203/StudentGradesMan.java">
+          <img src="https://img.shields.io/badge/View_Code-8E8875?style=for-the-badge&logo=github&logoColor=0E110F" alt="View Code" />
+        </a>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
