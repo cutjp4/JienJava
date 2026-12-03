@@ -57,14 +57,14 @@
       </a>
     </td>
     <td width="33%" align="center" valign="top">
-      <h4>ᴄʜᴀᴘᴛᴇʀ 1 · ᴍɪᴅᴛᴇʀᴍ ʟᴀʙ ᴛᴀꜱᴋ ₂</h4>
+      <h4>ᴄʜᴀᴘᴛᴇʀ 2 · ᴍɪᴅᴛᴇʀᴍ ʟᴀʙ ᴛᴀꜱᴋ ₂</h4>
       <p>MidtermLabTask2.java</p>
       <a href="https://github.com/cutjp4/JienJava/blob/main/Midterm/Lab%20Task%202/MidtermLabTask2.java">
         <img src="https://img.shields.io/badge/CHAPTER_1_·_LAB_2-8E8875?style=for-the-badge&color=8E8875&labelColor=0E110F&logo=github&logoColor=E6E1D6" />
       </a>
     </td>
     <td width="33%" align="center" valign="top">
-      <h4>ᴄʜᴀᴘᴛᴇʀ 1 · ᴍɪᴅᴛᴇʀᴍ ʟᴀʙ ᴛᴀꜱᴋ ₃</h4>
+      <h4>ᴄʜᴀᴘᴛᴇʀ 3 · ᴍɪᴅᴛᴇʀᴍ ʟᴀʙ ᴛᴀꜱᴋ ₃</h4>
       <p>StudentGradesMan.java</p>
       <a href="https://github.com/cutjp4/JienJava/blob/main/Midterm/Lab%20Task%203/StudentGradesMan.java">
         <img src="https://img.shields.io/badge/CHAPTER_1_·_LAB_3-2B241D?style=for-the-badge&color=2B241D&labelColor=8E8875&logo=github&logoColor=E6E1D6" />
