@@ -1,7 +1,7 @@
 <table width="100%">
   <tr>
     <td align="center">
-      <img src="goth.jpg" width="100%" alt="Southern Gothic top banner" />
+      <img src="Pic1.webp" width="100%" alt="Southern Gothic top banner" />
       <h1>Welcome to My Little Corner of the Internet</h1>
       <p><i>still learning, creating, and finding my own way. 🕯️</i></p>
     </td>
